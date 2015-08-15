@@ -45,3 +45,5 @@ In addition, since each container may have special requirements at launch time, 
     docker run -i --rm chapdev/chaperone-alpinejava --task get-launcher | sh
 
 Note that some tasks, such as `get-launcher` are piped into a local shell, since they provide custom shell scripts.
+
+These tasks are designed to be easily customized by developers by adding help and launcher templates in the `/apps/etc/skel` directory.
