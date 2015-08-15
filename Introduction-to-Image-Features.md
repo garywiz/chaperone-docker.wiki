@@ -1,5 +1,3 @@
-##Introduction to Image Features
-
 All of the images provided share a common set of features designed as a standard development framework which also caters to the varied needs of complex cloud deployments.  In other words, these images were designed from the ground-up in the spirit of [DevOps](https://en.wikipedia.org/wiki/DevOps), creating a seamless technology bridge between the needs of developers and the needs of those who manage infrastructure and deployment.
 
 All containers (and derivatives you create) support the following features:
